@@ -1,0 +1,31 @@
+
+[
+  {
+    "id": 1,
+    "question": "What is Python?",
+    "type": "exists",
+    "expected_answer": "Python is a high-level programming language.",
+    "relevant_chunks": [0, 1]
+  },
+  {
+    "id": 2,
+    "question": "What are the advantages and disadvantages of Python?",
+    "type": "partial",
+    "expected_answer": "Only the advantages are available in the documents.",
+    "relevant_chunks": [2]
+  },
+  {
+    "id": 3,
+    "question": "Who invented Java?",
+    "type": "not_exists",
+    "expected_answer": "Information is not available.",
+    "relevant_chunks": []
+  },
+  {
+    "id": 4,
+    "question": "What is the maximum value?",
+    "type": "conflict",
+    "expected_answer": "The documents provide conflicting values.",
+    "relevant_chunks": [3, 4]
+  }
+]

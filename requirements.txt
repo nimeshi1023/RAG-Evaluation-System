@@ -1,0 +1,12 @@
+
+sentence-transformers
+faiss-cpu
+pypdf
+pandas
+numpy
+scikit-learn
+requests
+streamlit
+matplotlib
+groq
+python-dotenv
