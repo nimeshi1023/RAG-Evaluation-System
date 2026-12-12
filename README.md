@@ -95,8 +95,8 @@ How the System Works
    from the context, identify missing information, and disclose
    conflicting information rather than inventing an answer.
 Evaluation
-The evaluation component can assess the following areas:
-Retrieval evaluation
+## The evaluation component can assess the following areas:
+## Retrieval evaluation
 - Precision@K: Number of relevant retrieved documents divided by
   K.
 - Recall@K: Number of relevant retrieved documents divided by the
@@ -106,7 +106,7 @@ Retrieval evaluation
 For questions with no relevant answer documents, Recall is not
 applicable; evaluate whether the system correctly identifies that the
 answer is unavailable.
-Generation evaluation
+## Generation evaluation
 - Faithfulness: Whether the generated answer is supported by the
   retrieved context.
 - Context relevance: Whether the retrieved context is relevant to
@@ -115,7 +115,7 @@ Generation evaluation
   expected/reference answer.
 - Hallucination rate: Proportion of answer claims that are
   unsupported by the retrieved context.
-Question categories
+## Question categories
 The evaluation set should include questions where:
 - The answer is available in the documents.
 - The answer is only partially available.
@@ -124,7 +124,7 @@ The evaluation set should include questions where:
 When diagnosing failures, assess retrieval and generation separately. A
 correct answer requires both relevant retrieval and a context-supported
 generated response.
-Important Notes
+## Important Notes
 - Run commands from the project root so that imports and document
   paths resolve correctly.
 - Ensure the src/ directory contains an empty __init__.py file so
